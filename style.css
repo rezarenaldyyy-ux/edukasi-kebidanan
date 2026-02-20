@@ -1,0 +1,103 @@
+/* style.css */
+:root {
+    --primary: #0d9488; /* Teal Medis */
+    --secondary: #be185d; /* Rose */
+    --bg-color: #f0fdfa;
+    --white: #ffffff;
+    --text: #1e293b;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Typography */
+h1, h2, h3 { color: var(--primary); margin-top: 0; }
+
+/* Form Elements */
+.form-group { margin-bottom: 20px; }
+label { display: block; font-weight: 600; margin-bottom: 8px; }
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+input:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1); }
+
+/* Captcha */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.captcha-code {
+    background: #334155;
+    color: white;
+    padding: 10px 20px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    border-radius: 6px;
+    font-style: italic;
+    user-select: none;
+}
+
+/* Button */
+.btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.btn:hover { background: #0f766e; transform: translateY(-1px); }
+
+/* Patient Dashboard */
+.patient-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid var(--primary);
+    margin-bottom: 30px;
+}
+.info-item span { display: block; font-size: 14px; color: #64748b; }
+.info-item strong { font-size: 18px; }
+
+/* Quiz Styles */
+.quiz-section { border-top: 2px solid #f1f5f9; padding-top: 20px; }
+.question-card {
+    background: #fffcf2;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.options label { font-weight: normal; display: block; margin: 8px 0; cursor: pointer; }
+
+/* Utility */
+.text-center { text-align: center; }
+.link-alt { color: var(--secondary); text-decoration: none; font-size: 14px; }
+.link-alt:hover { text-decoration: underline; }
